@@ -43,8 +43,6 @@ Atualmente também estou aprofundando meus estudos em Go, arquitetura de softwar
 ## 🚀 Projetos em destaque
 
 - **CV Builder AI** — Plataforma para criação inteligente de currículos utilizando IA.
-- **ShippingModule** — Módulo de frete desenvolvido seguindo boas práticas de arquitetura.
-- **MultiUserLaravel** — Sistema de autenticação e gerenciamento de múltiplos usuários utilizando Laravel.
 
 ## 📚 Atualmente estudando
 
